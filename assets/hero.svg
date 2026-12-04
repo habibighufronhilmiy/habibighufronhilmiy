@@ -1,21 +1,60 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-label="Habibi Ghufron Hilmiy, full-stack developer">
   <defs>
     <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#6C63FF" stop-opacity="0.28"/>
+      <stop offset="0" stop-color="#6C63FF" stop-opacity="0.30"/>
       <stop offset="1" stop-color="#6C63FF" stop-opacity="0"/>
     </linearGradient>
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
       <path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1"/>
     </pattern>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="line"><rect x="80" y="104" width="64" height="4" rx="2"/></clipPath>
+    <style>
+      @media (prefers-reduced-motion: reduce) {
+        .anim { display: none; }
+      }
+    </style>
   </defs>
 
   <rect width="1280" height="340" fill="#0D0D0D"/>
   <rect width="1280" height="340" fill="url(#grid)"/>
-  <circle cx="1060" cy="70" r="300" fill="url(#glow)"/>
+
+  <circle cx="1060" cy="70" r="300" fill="url(#glow)">
+    <animate attributeName="r" values="290;330;290" dur="14s" repeatCount="indefinite"/>
+  </circle>
+
+  <g class="anim">
+    <circle cx="180" cy="290" r="2.5" fill="#6C63FF" opacity="0">
+      <animate attributeName="opacity" values="0;0.55;0" dur="7s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;-14 -90" dur="7s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="620" cy="300" r="2" fill="#8E88FF" opacity="0">
+      <animate attributeName="opacity" values="0;0.45;0" dur="9s" begin="1.5s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;18 -120" dur="9s" begin="1.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="860" cy="280" r="3" fill="#6C63FF" opacity="0">
+      <animate attributeName="opacity" values="0;0.5;0" dur="8s" begin="3s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;-10 -70" dur="8s" begin="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1180" cy="270" r="2" fill="#8E88FF" opacity="0">
+      <animate attributeName="opacity" values="0;0.4;0" dur="10s" begin="0.8s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;8 -100" dur="10s" begin="0.8s" repeatCount="indefinite"/>
+    </circle>
+  </g>
 
   <text text-anchor="end" x="1200" y="300" font-family="Helvetica, Arial, sans-serif" font-size="200" font-weight="700" fill="#FFFFFF" fill-opacity="0.04" letter-spacing="-6">HGH</text>
 
   <rect x="80" y="104" width="64" height="4" rx="2" fill="#6C63FF"/>
+  <g clip-path="url(#line)" class="anim">
+    <rect x="60" y="104" width="30" height="4" fill="url(#shine)">
+      <animate attributeName="x" values="60;140" dur="3.2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
   <text x="80" y="168" font-family="Helvetica, Arial, sans-serif" font-size="52" font-weight="700" fill="#E8E8E8">Habibi Ghufron Hilmiy</text>
   <text x="80" y="212" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#A0A0A0">Full-stack developer &#183; Laravel, React and Flutter</text>
   <text x="80" y="266" font-family="Menlo, Consolas, monospace" font-size="15" fill="#6C6C6C">Jakarta, Indonesia &#183; open to a software engineering internship</text>
