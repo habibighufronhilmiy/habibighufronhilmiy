@@ -1,4 +1,4 @@
-<img src="assets/hero.svg" width="100%" alt="Habibi Ghufron Hilmiy" />
+﻿<img src="assets/hero.svg?v=2" width="100%" alt="Habibi Ghufron Hilmiy" />
 
 <div align="center">
 
