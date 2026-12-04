@@ -13,7 +13,7 @@
   <rect width="1280" height="340" fill="url(#grid)"/>
   <circle cx="1060" cy="70" r="300" fill="url(#glow)"/>
 
-  <text x="1000" y="300" font-family="Helvetica, Arial, sans-serif" font-size="240" font-weight="700" fill="#FFFFFF" fill-opacity="0.04" letter-spacing="-8">HGH</text>
+  <text text-anchor="end" x="1200" y="300" font-family="Helvetica, Arial, sans-serif" font-size="200" font-weight="700" fill="#FFFFFF" fill-opacity="0.04" letter-spacing="-6">HGH</text>
 
   <rect x="80" y="104" width="64" height="4" rx="2" fill="#6C63FF"/>
   <text x="80" y="168" font-family="Helvetica, Arial, sans-serif" font-size="52" font-weight="700" fill="#E8E8E8">Habibi Ghufron Hilmiy</text>

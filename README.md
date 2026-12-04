@@ -13,7 +13,8 @@
 Information Systems student at Universitas Bina Sarana Informatika, Jakarta. I build full-stack web applications with Laravel and mobile applications with Flutter, and I care more about whether the thing works for its users than how clever the code looks.
 
 - Built a monthly IPL (building maintenance fee) payment system for **PT Gunung Subur Sentosa** as a Visual Basic desktop app used by finance staff.
-- Team project **SiagaKU** placed in **IT RUSH 2026**, and **2nd place** at IT Bootcamp UBSI with a flood risk platform for Jakarta.
+- Built **SiagaKU** with a team for IT RUSH 2026: flood risk scores per sub-district across Jakarta.
+- Won **2nd place** at IT Bootcamp UBSI in software development.
 - Currently building **EcoSort AI**, automatic waste classification for IT Competition 2026.
 
 **Open to a software engineering, full-stack, or mobile developer internship.**
